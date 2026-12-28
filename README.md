@@ -136,7 +136,7 @@ To perform optional cleanup and avoid potential conflicts, you can run the follo
 ![Swagger Documentation](./public/Docs-Swagger.PNG)
 You can view the Swagger API documentation [here](http://localhost:3000/api-docs/).
 
-- **Adminer**: Adminer is available for internal database management at http://localhost:8089. This tool allows you to manage and interact with the database directly.
+- **Adminer**: Adminer is available for internal database management at http://localhost:8090. This tool allows you to manage and interact with the database directly.
 
 ![Adminer](./public/Adminer-US.PNG)
 You can access Adminer for internal database management [here](http://localhost:8090/).
@@ -307,9 +307,9 @@ Para realizar limpeza opcional e evitar possíveis conflitos, você pode executa
 - **Documentação da API Swagger**: A documentação da API Swagger pode ser acessada em http://localhost:3000/api-docs/. Isso fornece informações detalhadas sobre os endpoints da API e como usá-los.
 
 ![Documentação Swagger](./public/Docs-Swagger.PNG)
-Você pode visualizar a documentação da API Swagger[here](http://localhost:3000/api-docs/). (infelizmente não foi traduzido).
+Você pode visualizar a documentação da API Swagger [aqui](http://localhost:3000/api-docs/). (infelizmente não foi traduzido).
 
-- **Adminer**: O Adminer está disponível para gerenciamento interno do banco de dados em http://localhost:8089. Esta ferramenta permite que você gerencie e interaja com o banco de dados diretamente.
+- **Adminer**: O Adminer está disponível para gerenciamento interno do banco de dados em http://localhost:8090. Esta ferramenta permite que você gerencie e interaja com o banco de dados diretamente.
 
 ![Adminer](./public/Adminer-BR.PNG)
 Você pode acessar o Adminer para gerenciamento interno do banco de dados [aqui](http://localhost:8090/).
